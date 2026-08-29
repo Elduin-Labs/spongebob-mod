@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "spongebob",
+  "version": "${version}",
+  "name": "Bikini Bottom",
+  "description": "Adds SpongeBob, Patrick and Squidward as mobs you can spawn with eggs. Fan-made; not affiliated with Nickelodeon.",
+  "authors": [
+    "Elduin"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.spongebob.BikiniBottomMod"
+    ],
+    "client": [
+      "com.spongebob.client.BikiniBottomClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.8",
+    "java": ">=21"
+  }
+}
